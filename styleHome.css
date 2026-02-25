@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo img {
+    height: 40px;
+}
+
+.menu a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+}
+
+.menu a:hover {
+    color: #777;
+}
+
+.icons {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* BANNER */
+
+.banner {
+    position: relative;
+}
+
+.banner img {
+    width: 100%;
+    height: 900px;
+    object-fit: cover;
+}
+
+.banner-texto {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    color: white;
+    max-width: 600px;
+}
+
+.banner-texto h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* BOTAO BANNER */
+
+.btn {
+    background: white;
+    color: black;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    border: 1px solid black;
+}
+
+.btn:hover {
+    background: black;
+    color: white;
+}
+
+/* sessao 2 - CATEGORIA*/
+
+.categorias {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.categorias h2 {
+    font-size: 28px;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+}
+
+/* container lado a lado */
+.categorias-container{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+/* item clicável */
+.categoria-item {
+    text-decoration: none;
+    color: black;
+    width: 220px;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+
+/* imagem arredondada */
+.categoria-item img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+/* texto */
+.categoria-item p {
+    margin-top: 10px;
+    text-align: left; /* texto à esquerda */
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* efeito hover */
+.categoria img:hover {
+    transform: scale(1.08);
+}
